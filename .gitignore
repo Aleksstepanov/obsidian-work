@@ -1,0 +1,14 @@
+# Obsidian служебное
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/obsidian-git/data.json
+
+# Системный мусор
+.DS_Store
+Thumbs.db
+
+# Корзина Obsidian
+.trash/
+
+# Если используешь Excalidraw/плагины — добавь их кеши при необходимости
